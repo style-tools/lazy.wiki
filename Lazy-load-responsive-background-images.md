@@ -1,6 +1,6 @@
 $lazy can be used to lazy load responsive background images, both in HTML and [in stylesheets](https://docs.style.tools/lazy/lazybg) using its $lazybg extension. This Wiki shows how to lazy load **responsive background images**.
 
-To create responsive background images requires an advanced HTML filter and a solution to generate responsive images from a `background-image` source file. The [Style.Tools PHP library](https://pagespeed.pro/wordpress/) and CMS plugins provide an advanced image editing solution based on [Sharp.js](https://github.com/lovell/sharp/) that can easily generate optimized responsive images with support for Google WebP. The Style.Tools image editing solution can optimized images simultaneously and generate +100 responsive images in a few seconds.
+To create responsive background images requires an advanced HTML filter and a solution to generate responsive images from a `background-image` source file. The [Style.Tools PHP library](https://pagespeed.pro/wordpress/) and CMS plugins provide an advanced image editing solution based on [Sharp.js](https://github.com/lovell/sharp/) that can easily generate optimized responsive images with support for Google WebP. The Style.Tools image editing solution can generate +100 responsive images simultaneously in a few seconds.
 
 The following example shows how to generate responsive images using the Style.Tools PHP library.
 
