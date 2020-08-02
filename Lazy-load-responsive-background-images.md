@@ -159,7 +159,7 @@ $lazy('[data-zbg]', function(el) {
     }
 
     var mqMatch;
-    bg = el.getAttribute('rzbg');
+    var bg = el.getAttribute('rzbg');
     if (bg) {
         // parse responsive background image JSON
         bg = JSON.parse(bg);
