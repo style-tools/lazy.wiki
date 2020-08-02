@@ -117,7 +117,7 @@ The following $lazy code shows how to lazy load the responsive background images
 
 ```javascript
 // lazy load *[data-zbg] elements
-$lazy('[data-zbg]', function(el) {
+$lazy('[data-rzbg]', function(el) {
     function render_responsive_bg(e) {
         if (e) {
             if (e.matches) {
