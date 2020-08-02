@@ -1,4 +1,4 @@
-$lazy can be used to lazy load background images, both in HTML and in stylesheets. This Wiki shows how to lazy load background images in HTML.
+$lazy can be used to lazy load background images, both in HTML and [in stylesheets](https://docs.style.tools/lazy/lazybg) using its $lazybg extension. This Wiki shows how to lazy load background images in HTML.
 
 To lazy load background images in the HTML requires a HTML filter that rewrites `background-image` in inline styles to a custom data attribute. The [Style.Tools PHP library](https://pagespeed.pro/wordpress/) and CMS plugins provide easy solutions to setup a HTML filter for this purpose.
 
